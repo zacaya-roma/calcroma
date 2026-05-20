@@ -1,0 +1,9 @@
+{
+"name":"Калькулятор римских штор",
+"short_name":"Шторы",
+"start_url":"./",
+"display":"standalone",
+"background_color":"#ffffff",
+"theme_color":"#ffffff",
+"icons":[]
+}
